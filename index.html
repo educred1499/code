@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para mi amor ❤️</title>
+  <style>
+    body {
+      margin:0; 
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #ffd1dc, #fff);
+      display: flex; 
+      justify-content: center; 
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      text-align:center;
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      max-width: 600px;
+    }
+    h1 { font-size: 28px; margin-bottom: 15px; }
+    .heart-btn {
+      background: #ff4d6d;
+      color:#fff;
+      border:none;
+      border-radius: 50px;
+      padding: 12px 24px;
+      font-size:18px;
+      cursor:pointer;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+    .heart-btn:hover { transform: scale(1.05); }
+    .fade-out {
+      transform: scale(0);
+      opacity:0;
+    }
+    #contenido {
+      display:none;
+      margin-top:20px;
+      animation: fadeIn 1s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity:0; transform: translateY(20px); }
+      to { opacity:1; transform: translateY(0); }
+    }
+    #contenido img {
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+    #mensaje {
+      font-size: 24px;
+      font-weight: bold;
+      color:#c91540;
+      margin-top:15px;
+    }
+    #firma {
+      font-size:18px;
+      margin-top:8px;
+      color:#a11633;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hola mi amor ❤️</h1>
+    <button id="btn" class="heart-btn">💖 ¡Tócame!</button>
+
+    <div id="contenido">
+      <img src="https://drive.google.com/uc?export=view&id=1OTr6HL9iqwnShlzfKe_w7kpFu3tZo3Dz" alt="Nosotros" />
+      <div id="mensaje">Eres la mejor novia del mundo</div>
+      <div id="firma">Te amo, att. Miltoncito</div>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const cont = document.getElementById("contenido");
+
+    btn.addEventListener("click", () => {
+      btn.classList.add("fade-out");
+      setTimeout(() => {
+        btn.style.display = "none";
+        cont.style.display = "block";
+      }, 500);
+    });
+  </script>
+</body>
+</html>
